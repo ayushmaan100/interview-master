@@ -55,7 +55,7 @@ function HomePage() {
 
             <h1 className="text-5xl lg:text-7xl font-black leading-tight">
               <span className="bg-gradient-to-r from-primary via-secondary to-accent bg-clip-text text-transparent">
-                Code Together,
+                Code Together
               </span>
               <br />
               <span className="text-base-content">Learn Together</span>
